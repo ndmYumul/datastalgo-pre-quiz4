@@ -1,0 +1,15 @@
+# Django
+.env
+db.sqlite3
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments (Ignore all versions)
+venv/
+.venv/
+.venv-1/
+
+# Media/Static
+/static/
+/media/
